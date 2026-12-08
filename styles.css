@@ -3,7 +3,7 @@
   --surface: #141414;
   --ink: #F3F2EE;
   --muted: #93918C;
-  --accent: #D6C3A5; /* Subtle warm champagne gold */
+  --accent: #D6C3A5;
   --line: #222222;
   --font-serif: 'Cormorant Garamond', Georgia, serif;
   --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -75,7 +75,7 @@ body {
 
 .nav-links {
   display: flex;
-  gap: 2.25rem;
+  gap: 2rem;
 }
 
 .nav-links a {
@@ -130,7 +130,7 @@ body {
 
 /* HERO */
 .hero {
-  padding: 7rem 0 6rem;
+  padding: 6.5rem 0 5.5rem;
   border-bottom: 1px solid var(--line);
 }
 
@@ -146,11 +146,11 @@ body {
 .hero-title {
   font-family: var(--font-serif);
   font-weight: 400;
-  font-size: clamp(2.85rem, 6.2vw, 5.5rem);
-  line-height: 1.06;
+  font-size: clamp(2.65rem, 5.8vw, 5rem);
+  line-height: 1.08;
   letter-spacing: -0.02em;
-  max-width: 960px;
-  margin-bottom: 3.75rem;
+  max-width: 980px;
+  margin-bottom: 3.5rem;
 }
 
 .hero-title em {
@@ -167,15 +167,15 @@ body {
 }
 
 .hero-bio {
-  max-width: 500px;
+  max-width: 520px;
   font-size: 1rem;
   line-height: 1.75;
   color: var(--muted);
 }
 
-/* SECTIONS & WORK */
+/* SECTIONS & REPERTOIRE GRID */
 .section {
-  padding: 6rem 0;
+  padding: 5.5rem 0;
   border-bottom: 1px solid var(--line);
 }
 
@@ -183,7 +183,7 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: baseline;
-  margin-bottom: 3.25rem;
+  margin-bottom: 3rem;
 }
 
 .section-header h2 {
@@ -200,8 +200,8 @@ body {
 
 .project-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-  gap: 3.25rem 2.25rem;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 3rem 2rem;
 }
 
 .project-card {
@@ -212,17 +212,16 @@ body {
 
 .project-thumb {
   width: 100%;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 16 / 9;
   border: 1px solid var(--line);
-  margin-bottom: 1.5rem;
+  margin-bottom: 1.35rem;
   display: flex;
   align-items: center;
   justify-content: center;
   color: var(--muted);
-  font-size: 0.78rem;
+  font-size: 0.75rem;
   letter-spacing: 0.14em;
   cursor: pointer;
-  overflow: hidden;
   transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease;
 }
 
@@ -252,53 +251,115 @@ body {
 }
 
 .project-desc {
-  font-size: 0.925rem;
-  line-height: 1.7;
+  font-size: 0.9rem;
+  line-height: 1.68;
   color: var(--muted);
-  margin-bottom: 1.5rem;
+  margin-bottom: 1.35rem;
 }
 
-/* ABOUT */
+/* TRANSCRIPTIONS & SHEET MUSIC */
+.arrangements-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.35fr;
+  gap: 4rem;
+  align-items: start;
+}
+
+.score-list {
+  list-style: none;
+  border-top: 1px solid var(--line);
+}
+
+.score-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.score-title {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 1.3rem;
+  color: var(--ink);
+  margin-bottom: 0.25rem;
+}
+
+.score-meta {
+  display: block;
+  font-size: 0.825rem;
+  color: var(--muted);
+}
+
+.score-link {
+  font-size: 0.825rem;
+  color: var(--accent);
+  text-decoration: none;
+  white-space: nowrap;
+  padding-bottom: 2px;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s ease;
+}
+
+.score-link:hover {
+  border-bottom-color: var(--accent);
+}
+
+/* ABOUT & AWARDS */
 .about-grid {
   display: grid;
-  grid-template-columns: 1.3fr 1fr;
+  grid-template-columns: 1fr 1.2fr;
   gap: 4.5rem;
 }
 
 .lead-text {
   font-family: var(--font-serif);
-  font-size: 2rem;
+  font-size: 1.9rem;
   line-height: 1.32;
   letter-spacing: -0.01em;
-  margin-bottom: 1.75rem;
+  margin-bottom: 1.5rem;
 }
 
 .body-text {
   line-height: 1.8;
   color: var(--muted);
-  margin-bottom: 2.5rem;
-  max-width: 540px;
+  margin-bottom: 2.25rem;
 }
 
 .spec-group {
-  margin-bottom: 2.75rem;
+  margin-bottom: 2.25rem;
 }
 
 .spec-group h3 {
-  font-size: 0.78rem;
+  font-size: 0.8rem;
   font-weight: 500;
   text-transform: uppercase;
   letter-spacing: 0.12em;
   color: var(--accent);
-  margin-bottom: 1rem;
-  padding-bottom: 0.75rem;
+  margin-bottom: 0.85rem;
+  padding-bottom: 0.6rem;
   border-bottom: 1px solid var(--line);
 }
 
 .spec-list {
   list-style: none;
-  line-height: 2.2;
-  font-size: 0.925rem;
+  line-height: 1.95;
+  font-size: 0.9rem;
+  color: var(--ink);
+}
+
+.spec-list li {
+  padding-left: 1rem;
+  position: relative;
+}
+
+.spec-list li::before {
+  content: "—";
+  position: absolute;
+  left: 0;
+  color: var(--muted);
 }
 
 /* FOOTER */
@@ -312,7 +373,7 @@ body {
 
 .email-link {
   font-family: var(--font-serif);
-  font-size: clamp(2.25rem, 5vw, 4.25rem);
+  font-size: clamp(2rem, 4.8vw, 4rem);
   font-weight: 400;
   letter-spacing: -0.02em;
   color: var(--ink);
@@ -371,7 +432,7 @@ body {
 .modal-content {
   background: var(--surface);
   border: 1px solid var(--line);
-  max-width: 720px;
+  max-width: 680px;
   width: 100%;
   padding: 2.75rem;
   max-height: 90vh;
@@ -390,19 +451,13 @@ body {
   font-weight: 400;
   font-size: 2.5rem;
   letter-spacing: -0.015em;
-  margin-bottom: 1.5rem;
+  margin-bottom: 1.75rem;
 }
 
-.modal-banner {
-  height: 220px;
-  border: 1px solid var(--line);
-  margin-bottom: 2rem;
-}
-
-.modal-details {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 2rem;
+.modal-details.single-col {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
   margin-bottom: 2.25rem;
   line-height: 1.7;
   font-size: 0.925rem;
@@ -410,15 +465,38 @@ body {
 }
 
 .modal-details h4 {
-  color: var(--ink);
+  color: var(--accent);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
   font-weight: 500;
-  margin-bottom: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.modal-repertoire-list {
+  list-style: none;
+  color: var(--ink);
+  line-height: 2;
+}
+
+.modal-repertoire-list li {
+  padding-left: 1.1rem;
+  position: relative;
+}
+
+.modal-repertoire-list li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: var(--accent);
 }
 
 /* RESPONSIVE */
-@media (max-width: 768px) {
+@media (max-width: 850px) {
   body { padding: 0 1.25rem; }
   .header-email { display: none; }
+  .nav-links { gap: 1.25rem; font-size: 0.8rem; }
   .hero { padding: 4.5rem 0; }
-  .about-grid, .modal-details { grid-template-columns: 1fr; gap: 2.5rem; }
+  .arrangements-layout, .about-grid { grid-template-columns: 1fr; gap: 2.75rem; }
+  .score-item { flex-direction: column; align-items: flex-start; gap: 0.5rem; }
 }
