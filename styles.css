@@ -111,14 +111,17 @@ body {
 
 .btn-minimal {
   display: inline-block;
+  background: transparent;
   padding: 0.9rem 1.75rem;
   border: 1px solid var(--line);
   border-radius: 999px;
   color: var(--ink);
   text-decoration: none;
+  font-family: var(--font-sans);
   font-size: 0.875rem;
   font-weight: 400;
   letter-spacing: 0.02em;
+  cursor: pointer;
   transition: border-color 0.25s ease, background 0.25s ease, color 0.25s ease;
 }
 
@@ -173,7 +176,7 @@ body {
   color: var(--muted);
 }
 
-/* SECTIONS & REPERTOIRE GRID */
+/* SECTIONS */
 .section {
   padding: 5.5rem 0;
   border-bottom: 1px solid var(--line);
@@ -198,63 +201,40 @@ body {
   font-size: 0.85rem;
 }
 
-.project-grid {
+/* REPERTOIRE COLUMNS & COLLAPSIBLE DRAWER */
+.rep-columns {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 3rem 2rem;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
 }
 
-.project-card {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
+.rep-toggle-bar {
+  margin-top: 1.25rem;
+  padding-top: 1.75rem;
+  border-top: 1px solid var(--line);
 }
 
-.project-thumb {
-  width: 100%;
-  aspect-ratio: 16 / 9;
+.full-rep-drawer {
+  margin-top: 2.75rem;
+  padding: 2.75rem;
+  background-color: var(--surface);
   border: 1px solid var(--line);
-  margin-bottom: 1.35rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--muted);
-  font-size: 0.75rem;
-  letter-spacing: 0.14em;
-  cursor: pointer;
-  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s ease;
+  animation: fadeIn 0.3s ease;
 }
 
-.project-card:hover .project-thumb {
-  transform: scale(0.985);
-  border-color: var(--accent);
+.full-rep-drawer[hidden] {
+  display: none;
 }
 
-.project-meta {
-  width: 100%;
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  margin-bottom: 0.6rem;
+.full-rep-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.75rem 4rem;
 }
 
-.project-title {
-  font-family: var(--font-serif);
-  font-weight: 500;
-  font-size: 1.45rem;
-  letter-spacing: -0.01em;
-}
-
-.project-tag {
-  font-size: 0.8rem;
-  color: var(--accent);
-}
-
-.project-desc {
-  font-size: 0.9rem;
-  line-height: 1.68;
-  color: var(--muted);
-  margin-bottom: 1.35rem;
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: translateY(0); }
 }
 
 /* TRANSCRIPTIONS & SHEET MUSIC */
@@ -412,91 +392,16 @@ body {
   color: var(--accent);
 }
 
-/* MODAL */
-.modal {
-  display: none;
-  position: fixed;
-  inset: 0;
-  background: rgba(0, 0, 0, 0.82);
-  backdrop-filter: blur(8px);
-  z-index: 200;
-  padding: 2rem;
-  align-items: center;
-  justify-content: center;
-}
-
-.modal.active {
-  display: flex;
-}
-
-.modal-content {
-  background: var(--surface);
-  border: 1px solid var(--line);
-  max-width: 680px;
-  width: 100%;
-  padding: 2.75rem;
-  max-height: 90vh;
-  overflow-y: auto;
-}
-
-.modal-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: 1rem;
-}
-
-.modal-content h2 {
-  font-family: var(--font-serif);
-  font-weight: 400;
-  font-size: 2.5rem;
-  letter-spacing: -0.015em;
-  margin-bottom: 1.75rem;
-}
-
-.modal-details.single-col {
-  display: flex;
-  flex-direction: column;
-  gap: 1.75rem;
-  margin-bottom: 2.25rem;
-  line-height: 1.7;
-  font-size: 0.925rem;
-  color: var(--muted);
-}
-
-.modal-details h4 {
-  color: var(--accent);
-  font-size: 0.78rem;
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
-  font-weight: 500;
-  margin-bottom: 0.75rem;
-}
-
-.modal-repertoire-list {
-  list-style: none;
-  color: var(--ink);
-  line-height: 2;
-}
-
-.modal-repertoire-list li {
-  padding-left: 1.1rem;
-  position: relative;
-}
-
-.modal-repertoire-list li::before {
-  content: "•";
-  position: absolute;
-  left: 0;
-  color: var(--accent);
-}
-
 /* RESPONSIVE */
 @media (max-width: 850px) {
   body { padding: 0 1.25rem; }
   .header-email { display: none; }
   .nav-links { gap: 1.25rem; font-size: 0.8rem; }
   .hero { padding: 4.5rem 0; }
-  .arrangements-layout, .about-grid { grid-template-columns: 1fr; gap: 2.75rem; }
+  .rep-columns, .full-rep-grid, .arrangements-layout, .about-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+  .full-rep-drawer { padding: 1.75rem; }
   .score-item { flex-direction: column; align-items: flex-start; gap: 0.5rem; }
 }
