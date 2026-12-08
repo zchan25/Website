@@ -62,17 +62,22 @@ body {
   transition: opacity 0.4s ease;
 }
 
-/* SCROLL REVEAL ANIMATION */
+/* ALWAYS-VISIBLE ENTRANCE ANIMATION */
 .reveal {
-  opacity: 0;
-  transform: translateY(26px);
-  transition: opacity 0.85s cubic-bezier(0.16, 1, 0.3, 1),
-              transform 0.85s cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-.reveal.is-visible {
   opacity: 1;
   transform: translateY(0);
+  animation: gentleFadeIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes gentleFadeIn {
+  from {
+    opacity: 0.01;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 /* HEADER */
