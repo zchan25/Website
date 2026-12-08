@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=4" />
+  <link rel="stylesheet" href="styles.css?v=5" />
 </head>
 <body>
 
@@ -15,12 +15,13 @@
   <header class="site-header">
     <div class="brand-group">
       <a href="#" class="logo">Zohan Chan</a>
-      <a href="mailto:zchanpiano25@gmail.com" class="header-email">zchanpiano25@gmail.com</a>
+      <a href="mailto:zhnchan99@gmail.com" class="header-email">zhnchan99@gmail.com</a>
     </div>
     <nav class="nav-links">
+      <a href="#about">About</a>
       <a href="#work">Repertoire</a>
       <a href="#arrangements">Transcriptions</a>
-      <a href="#about">About &amp; Honours</a>
+      <a href="#honours">Honours</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
@@ -34,42 +35,67 @@
       </h1>
       <div class="hero-footer">
         <p class="hero-bio">
-          Edmonton-based pianist, ensemble soloist, and composer performing solo and collaborative literature with a focus on tonal nuance, structural clarity, and classical-romantic arranging.
+          Edmonton-based pianist and composer performing solo and collaborative literature with a focus on tonal nuance and structural clarity.
         </p>
-        <a href="#work" class="text-link">Explore repertoire &amp; sheet music ↓</a>
+        <a href="#about" class="text-link">About, repertoire &amp; sheet music ↓</a>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION (MOVED ABOVE REPERTOIRE) -->
+    <section id="about" class="section about-grid">
+      <div class="about-left">
+        <div class="section-header">
+          <h2>About</h2>
+        </div>
+        <p class="lead-text">
+          Serious about music, slightly less serious about everything else.
+        </p>
+        <p class="body-text">
+          Hi, I’m Zohan—an amateur classical pianist and composer based in Edmonton, Alberta. Whether I’m digging into a late Beethoven sonata, chasing down way too many notes in a Liszt transcription, or writing four-hand arrangements for fun, I love music that balances architectural clarity with genuine personality.
+        </p>
+      </div>
+
+      <div class="about-right">
+        <div class="spec-group" style="margin-bottom: 0;">
+          <h3>Highlights &amp; Roles</h3>
+          <ul class="spec-list">
+            <li>Soloist — Wye Strings Ensemble (2026)</li>
+            <li>Finalist — Canada West Performing Arts Festival (2025)</li>
+            <li>Rose Bowl Award Recipient — Sherwood Park Music Festival (2024)</li>
+            <li>1st Place, Music Composition — Alberta Music Festival Association (2024)</li>
+          </ul>
+        </div>
       </div>
     </section>
 
     <!-- REPERTOIRE SECTION -->
     <section id="work" class="section">
-      <div class="section-header">
-        <h2>Repertoire</h2>
-        <span class="muted">In Progress &amp; Upcoming</span>
+      <div class="section-header repertoire-header">
+        <div>
+          <h2>Repertoire</h2>
+          <p class="section-subtitle">Selected works spanning Beethoven, Chopin, Liszt, and beyond.</p>
+        </div>
+        <span class="muted">Current &amp; Wishlist</span>
       </div>
 
       <!-- TWO-COLUMN ACTIVE & FUTURE LISTS -->
       <div class="rep-columns">
         <div class="spec-group">
-          <h3>Currently Working On</h3>
+          <h3>Currently Working On Pieces Such As</h3>
           <ul class="spec-list">
             <li>J.S. Bach — Italian Concerto in F Major, BWV 971</li>
-            <li>Frédéric Chopin — Scherzo No. 3 in C-sharp Minor, Op. 39</li>
             <li>Ludwig van Beethoven — Piano Sonata No. 26 in E-flat Major, Op. 81a “Les Adieux”</li>
-            <li>Nikolai Kapustin — Prelude No. 23 in F Major, Op. 53</li>
+            <li>Frédéric Chopin — Scherzo No. 3 in C-sharp Minor, Op. 39</li>
             <li>Sophie-Carmen Eckhardt-Gramatté — Nocturne</li>
-            <li>Pyotr Ilyich Tchaikovsky / Mikhail Pletnev — Pas de Deux (The Nutcracker)</li>
           </ul>
         </div>
 
         <div class="spec-group">
-          <h3>Future Works to Learn</h3>
+          <h3>Some Pieces I Want to Learn</h3>
           <ul class="spec-list">
-            <li>Frédéric Chopin — Scherzo No. 4 in E Major, Op. 54</li>
-            <li>Franz Liszt — Mephisto Waltz No. 1, S. 514</li>
-            <li>Franz Liszt — Transcendental Étude No. 11 in D-flat Major, S. 139 “Harmonies du soir”</li>
-            <li>Sergei Rachmaninoff — Moments Musicaux, Op. 16</li>
             <li>Johann Strauss II / Alfred Grünfeld — Soirée de Vienne, Op. 56</li>
-            <li>Johann Strauss II / Adolf Schulz-Evler — Arabesques on “An der schönen blauen Donau”</li>
+            <li>Franz Liszt — Mephisto Waltz No. 1, S. 514</li>
+            <li>Frédéric Chopin — Scherzo No. 3 in C-sharp Minor, Op. 39</li>
           </ul>
         </div>
       </div>
@@ -150,7 +176,7 @@
     <section id="arrangements" class="section">
       <div class="section-header">
         <h2>Transcriptions &amp; Arrangements</h2>
-        <span class="muted">Classical–Romantic Style · Free PDF Scores</span>
+        <span class="muted">Free PDF Scores</span>
       </div>
 
       <div class="arrangements-layout">
@@ -159,9 +185,9 @@
             Concert transcriptions and four-hand adaptations written in a Classical–Romantic pianistic idiom.
           </p>
           <p class="body-text">
-            Inspired by the golden-age transcription tradition, my arrangements reimagine orchestral, film, and violin works for solo and four-hand piano. All sheet music is completely free—send an email with the title(s) you would like, and I will send over the PDF scores.
+            Inspired by the golden-age transcription tradition, my arrangements reimagine orchestral and film works for solo and four-hand piano. All sheet music is completely free—send an email with the title(s) you would like, and I will send over the PDF scores.
           </p>
-          <a href="mailto:zchanpiano25@gmail.com?subject=Sheet%20Music%20Request" class="btn-minimal">Request Free Sheet Music ↗</a>
+          <a href="mailto:zhnchan99@gmail.com?subject=Sheet%20Music%20Request" class="btn-minimal">Request Free Sheet Music ↗</a>
 
           <div class="spec-group" style="margin-top: 3rem; margin-bottom: 0;">
             <h3>Currently Transcribing</h3>
@@ -182,63 +208,42 @@
                 <span class="score-title">Mendelssohn / Liszt — A Midsummer Night’s Dream (Wedding March)</span>
                 <span class="score-meta">Arranged for Piano Four-Hands (1 Piano, 4 Hands)</span>
               </div>
-              <a href="mailto:zchanpiano25@gmail.com?subject=Sheet%20Music:%20Wedding%20March%20(4%20Hands)" class="score-link">Request PDF →</a>
+              <a href="mailto:zhnchan99@gmail.com?subject=Sheet%20Music:%20Wedding%20March%20(4%20Hands)" class="score-link">Request PDF →</a>
             </li>
             <li class="score-item">
               <div>
                 <span class="score-title">Joe Hisaishi — Castle in the Sky (Laputa)</span>
                 <span class="score-meta">Solo Piano Transcription</span>
               </div>
-              <a href="mailto:zchanpiano25@gmail.com?subject=Sheet%20Music:%20Castle%20in%20the%20Sky" class="score-link">Request PDF →</a>
+              <a href="mailto:zhnchan99@gmail.com?subject=Sheet%20Music:%20Castle%20in%20the%20Sky" class="score-link">Request PDF →</a>
             </li>
             <li class="score-item">
               <div>
                 <span class="score-title">Joe Hisaishi — One Summer’s Day (Spirited Away)</span>
                 <span class="score-meta">Solo Piano Transcription</span>
               </div>
-              <a href="mailto:zchanpiano25@gmail.com?subject=Sheet%20Music:%20One%20Summer's%20Day" class="score-link">Request PDF →</a>
+              <a href="mailto:zhnchan99@gmail.com?subject=Sheet%20Music:%20One%20Summer's%20Day" class="score-link">Request PDF →</a>
             </li>
             <li class="score-item">
               <div>
                 <span class="score-title">Alan Menken — When Will My Life Begin (Tangled)</span>
                 <span class="score-meta">Solo Piano Arrangement</span>
               </div>
-              <a href="mailto:zchanpiano25@gmail.com?subject=Sheet%20Music:%20When%20Will%20My%20Life%20Begin" class="score-link">Request PDF →</a>
+              <a href="mailto:zhnchan99@gmail.com?subject=Sheet%20Music:%20When%20Will%20My%20Life%20Begin" class="score-link">Request PDF →</a>
             </li>
           </ul>
         </div>
       </div>
     </section>
 
-    <!-- ABOUT & ACHIEVEMENTS SECTION -->
-    <section id="about" class="section about-grid">
-      <div class="about-left">
-        <div class="section-header">
-          <h2>About</h2>
-        </div>
-        <p class="lead-text">
-          Combining Romantic lyricism, classical architecture, and contemporary rhythmic energy.
-        </p>
-        <p class="body-text">
-          Zohan Chan is a classical pianist based in Edmonton, Alberta. Performing regularly as a solo recitalist, ensemble soloist, and duet partner, he has earned top honours across the Sherwood Park Music Festival, the Alberta Music Festival Association (AMFA), and the Canada West Performing Arts Festival—alongside provincial recognition for original music composition.
-        </p>
-
-        <div class="spec-group" style="margin-top: 2.5rem;">
-          <h3>Highlights &amp; Roles</h3>
-          <ul class="spec-list">
-            <li>Soloist — Wye Strings Ensemble (2026)</li>
-            <li>Rose Bowl Award Recipient — Sherwood Park Music Festival (2024)</li>
-            <li>1st Place, Music Composition (18 &amp; Over) — AMFA (2024)</li>
-            <li>Canada West Performing Arts Festival Finalist &amp; Multi-Year Nominee</li>
-          </ul>
-        </div>
+    <!-- HONOURS & ACHIEVEMENTS SECTION (SEPARATED AT BOTTOM) -->
+    <section id="honours" class="section">
+      <div class="section-header">
+        <h2>Honours &amp; Achievements</h2>
+        <span class="muted">2022 — 2026</span>
       </div>
 
-      <div class="about-right">
-        <div class="section-header">
-          <h2>Awards &amp; Honours</h2>
-        </div>
-
+      <div class="honours-grid">
         <div class="spec-group">
           <h3>2026</h3>
           <ul class="spec-list">
@@ -284,15 +289,16 @@
     <!-- CONTACT FOOTER -->
     <footer id="contact" class="site-footer">
       <div class="footer-cta">
-        <span class="eyebrow">For performances, collaborations, or free sheet music requests</span>
-        <a href="mailto:zchanpiano25@gmail.com" class="email-link">zchanpiano25@gmail.com ↗</a>
+        <span class="eyebrow">For collaborations, performances, or free sheet music requests</span>
+        <a href="mailto:zhnchan99@gmail.com" class="email-link">zhnchan99@gmail.com ↗</a>
       </div>
 
       <div class="footer-bottom">
         <div class="social-links">
+          <a href="#about">About</a>
           <a href="#work">Repertoire</a>
           <a href="#arrangements">Transcriptions</a>
-          <a href="#about">Awards</a>
+          <a href="#honours">Honours</a>
         </div>
         <span class="muted">© 2026 Zohan Chan — Edmonton, AB</span>
       </div>
