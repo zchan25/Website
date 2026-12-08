@@ -3,101 +3,84 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>YOUR NAME — Creative Portfolio</title>
+  <title>Your Name — Creative Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
   <!-- TOP NAVIGATION -->
   <header class="site-header">
-    <a href="#" class="logo">YOUR_NAME©26</a>
+    <a href="#" class="logo">Your Name</a>
     <nav class="nav-links">
-      <a href="#work">[01] WORK</a>
-      <a href="#about">[02] ABOUT</a>
-      <a href="#contact">[03] CONTACT</a>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
     </nav>
-    <a href="mailto:hello@yourdomain.com" class="btn-small">AVAILABLE FOR WORK ↗</a>
   </header>
 
-  <!-- HERO SECTION -->
   <main>
+    <!-- HERO SECTION -->
     <section class="hero">
-      <div class="hero-meta">
-        <span>BASED IN EDMONTON, AB</span>
-        <span>DESIGN / DIRECTION / CODE</span>
-      </div>
+      <p class="eyebrow">Multidisciplinary Designer &amp; Art Director — Calgary, AB</p>
       <h1 class="hero-title">
-        CRAFTING RAW,<br />
-        UNAPOLOGETIC<br />
-        <span class="highlight">DIGITAL WORK.</span>
+        Crafting quiet, intentional brand identities and <em>thoughtful</em> digital experiences.
       </h1>
       <div class="hero-footer">
         <p class="hero-bio">
-          I’m Alex—a multidisciplinary creative building bold brand identities, interactive web experiences, and visual systems that refuse to blend in.
+          I partner with cultural institutions, founders, and independent studios to distill complex ideas into clear, enduring visual systems.
         </p>
-        <a href="#work" class="btn-primary">EXPLORE SELECTED WORK ↓</a>
+        <a href="#work" class="text-link">View selected work ↓</a>
       </div>
     </section>
-
-    <!-- RUNNING MARQUEE -->
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee-track">
-        <span>ART DIRECTION ★ BRAND IDENTITY ★ INTERACTIVE WEB ★ TYPOGRAPHY ★ CREATIVE CODING ★ </span>
-        <span>ART DIRECTION ★ BRAND IDENTITY ★ INTERACTIVE WEB ★ TYPOGRAPHY ★ CREATIVE CODING ★ </span>
-      </div>
-    </div>
 
     <!-- SELECTED WORK GRID -->
     <section id="work" class="section">
       <div class="section-header">
-        <h2>[01] SELECTED WORK</h2>
-        <span>(2024 — 2026)</span>
+        <h2>Selected Work</h2>
+        <span class="muted">2024 — 2026</span>
       </div>
 
       <div class="project-grid">
         <!-- Project 1 -->
-        <article class="project-card" data-project="0">
-          <div class="project-top">
-            <span class="project-num">001</span>
-            <span class="project-tag">BRANDING / WEB</span>
+        <article class="project-card">
+          <div class="project-thumb open-modal" data-project="0" style="background-color: #EAE7E1;">
+            <span>01</span>
           </div>
-          <div class="project-thumb" style="background-color: #FF4D00;">
-            <span>PROJECT VISUAL 01</span>
+          <div class="project-meta">
+            <h3 class="project-title">Kinetic Sound Labs</h3>
+            <span class="project-tag">Brand Identity, Web</span>
           </div>
-          <h3 class="project-title">KINETIC SOUND LABS</h3>
-          <p class="project-desc">Visual identity and WebGL audio visualizer for an independent synthesizer collective.</p>
-          <button class="btn-outline open-modal" data-project="0">VIEW CASE STUDY →</button>
+          <p class="project-desc">Visual identity and interactive audio playground for an independent synthesizer collective.</p>
+          <button class="text-link open-modal" data-project="0">Read case study →</button>
         </article>
 
         <!-- Project 2 -->
-        <article class="project-card" data-project="1">
-          <div class="project-top">
-            <span class="project-num">002</span>
-            <span class="project-tag">EDITORIAL / PRINT</span>
+        <article class="project-card">
+          <div class="project-thumb open-modal" data-project="1" style="background-color: #E2E5E4;">
+            <span>02</span>
           </div>
-          <div class="project-thumb" style="background-color: #D4FF00;">
-            <span>PROJECT VISUAL 02</span>
+          <div class="project-meta">
+            <h3 class="project-title">Concrete &amp; Form</h3>
+            <span class="project-tag">Editorial, Print</span>
           </div>
-          <h3 class="project-title">CONCRETE &amp; FORM</h3>
-          <p class="project-desc">180-page architectural monograph and digital archive celebrating brutalist civic structures.</p>
-          <button class="btn-outline open-modal" data-project="1">VIEW CASE STUDY →</button>
+          <p class="project-desc">180-page architectural monograph and digital archive documenting post-war civic structures.</p>
+          <button class="text-link open-modal" data-project="1">Read case study →</button>
         </article>
 
         <!-- Project 3 -->
-        <article class="project-card" data-project="2">
-          <div class="project-top">
-            <span class="project-num">003</span>
-            <span class="project-tag">PRODUCT / UI</span>
+        <article class="project-card">
+          <div class="project-thumb open-modal" data-project="2" style="background-color: #E8E3DC;">
+            <span>03</span>
           </div>
-          <div class="project-thumb" style="background-color: #00E5FF;">
-            <span>PROJECT VISUAL 03</span>
+          <div class="project-meta">
+            <h3 class="project-title">Mono Type Foundry</h3>
+            <span class="project-tag">Product Design, UI</span>
           </div>
-          <h3 class="project-title">MONO TYPE FOUNDRY</h3>
-          <p class="project-desc">Interactive specimen tester and e-commerce storefront for variable display typefaces.</p>
-          <button class="btn-outline open-modal" data-project="2">VIEW CASE STUDY →</button>
+          <p class="project-desc">Interactive specimen tester and minimalist storefront for variable display typefaces.</p>
+          <button class="text-link open-modal" data-project="2">Read case study →</button>
         </article>
       </div>
     </section>
@@ -106,33 +89,33 @@
     <section id="about" class="section about-grid">
       <div class="about-left">
         <div class="section-header">
-          <h2>[02] ABOUT ME</h2>
+          <h2>About</h2>
         </div>
         <p class="lead-text">
-          Good design shouldn’t feel like wallpaper. I combine Swiss grid discipline with raw, tactile web engineering to make work people actually remember.
+          I believe clarity is the highest form of sophistication. My work balances typographic precision with warm, human storytelling.
         </p>
         <p class="body-text">
-          Over the past four years, I’ve partnered with independent studios, cultural institutions, and startups to turn messy ideas into sharp digital products. When I’m not pushing pixels or writing CSS, I’m usually shooting 35mm film or hunting down brutalist buildings.
+          Over the past four years, I’ve worked across brand strategy, editorial design, and front-end development—helping teams build digital products that feel effortless to use. Outside the studio, I spend my time shooting medium-format film and exploring the Rockies.
         </p>
-        <a href="assets/resume.pdf" class="btn-primary" target="_blank">DOWNLOAD RESUME [PDF] ↗</a>
+        <a href="assets/resume.pdf" class="btn-minimal" target="_blank">Download Resume (PDF) ↗</a>
       </div>
 
       <div class="about-right">
-        <div class="spec-box">
-          <h3>CAPABILITIES</h3>
+        <div class="spec-group">
+          <h3>Capabilities</h3>
           <ul class="spec-list">
-            <li>01 / Art &amp; Creative Direction</li>
-            <li>02 / Brand Identity &amp; Typography</li>
-            <li>03 / UI/UX &amp; Design Systems</li>
-            <li>04 / Front-End Dev (HTML, CSS, JS, React)</li>
+            <li>Art &amp; Creative Direction</li>
+            <li>Brand Identity &amp; Typography</li>
+            <li>UI/UX &amp; Design Systems</li>
+            <li>Front-End Development (HTML, CSS, JS, React)</li>
           </ul>
         </div>
-        <div class="spec-box">
-          <h3>RECOGNITION &amp; CLIENTS</h3>
+        <div class="spec-group">
+          <h3>Recognition &amp; Clients</h3>
           <ul class="spec-list">
-            <li>★ Awwwards Honorable Mention (2025)</li>
-            <li>★ Type Directors Club Shortlist</li>
-            <li>★ Collaborated with: Studio North, Void Press, Arc Audio</li>
+            <li>Awwwards Honorable Mention (2025)</li>
+            <li>Type Directors Club Shortlist</li>
+            <li>Selected Clients: Studio North, Void Press, Arc Audio</li>
           </ul>
         </div>
       </div>
@@ -141,18 +124,18 @@
     <!-- CONTACT FOOTER -->
     <footer id="contact" class="site-footer">
       <div class="footer-cta">
-        <span>HAVE A PROJECT IN MIND?</span>
-        <a href="mailto:hello@yourdomain.com" class="email-link">HELLO@YOURDOMAIN.COM ↗</a>
+        <span class="eyebrow">Available for select commissions</span>
+        <a href="mailto:hello@yourdomain.com" class="email-link">hello@yourdomain.com ↗</a>
       </div>
 
       <div class="footer-bottom">
         <div class="social-links">
-          <a href="https://github.com" target="_blank">GITHUB</a>
-          <a href="https://linkedin.com" target="_blank">LINKEDIN</a>
-          <a href="https://instagram.com" target="_blank">INSTAGRAM</a>
-          <a href="https://are.na" target="_blank">ARE.NA</a>
+          <a href="https://github.com" target="_blank">GitHub</a>
+          <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+          <a href="https://instagram.com" target="_blank">Instagram</a>
+          <a href="https://are.na" target="_blank">Are.na</a>
         </div>
-        <span class="copyright">© 2026 YOUR NAME. HAND-CODED WITH ZERO BLOAT.</span>
+        <span class="muted">© 2026 Your Name</span>
       </div>
     </footer>
   </main>
@@ -161,22 +144,22 @@
   <div id="project-modal" class="modal" aria-hidden="true">
     <div class="modal-content">
       <div class="modal-header">
-        <span id="modal-tag">CATEGORY</span>
-        <button id="close-modal" class="btn-small">CLOSE [X]</button>
+        <span id="modal-tag" class="muted">Category</span>
+        <button id="close-modal" class="text-link">Close ✕</button>
       </div>
-      <h2 id="modal-title">PROJECT TITLE</h2>
+      <h2 id="modal-title">Project Title</h2>
       <div id="modal-banner" class="modal-banner"></div>
       <div class="modal-details">
         <div>
-          <h4>THE BRIEF</h4>
+          <h4>The Brief</h4>
           <p id="modal-brief"></p>
         </div>
         <div>
-          <h4>THE EXECUTION</h4>
+          <h4>The Execution</h4>
           <p id="modal-execution"></p>
         </div>
       </div>
-      <a id="modal-link" href="#" target="_blank" class="btn-primary">LAUNCH LIVE PROJECT ↗</a>
+      <a id="modal-link" href="#" target="_blank" class="btn-minimal">Visit Live Project ↗</a>
     </div>
   </div>
 
