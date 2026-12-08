@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=3" />
+  <link rel="stylesheet" href="styles.css?v=4" />
 </head>
 <body>
 
@@ -30,11 +30,11 @@
     <section class="hero">
       <p class="eyebrow">Classical Pianist &amp; Arranger — Edmonton, AB</p>
       <h1 class="hero-title">
-        Rooted in Beethoven, Chopin, and Liszt—with a focus on <em>expressive</em> virtuosity and original transcriptions.
+        Exploring Classical, Romantic, and Contemporary repertoire—alongside <em>expressive</em> concert transcriptions.
       </h1>
       <div class="hero-footer">
         <p class="hero-bio">
-          Edmonton-based pianist, ensemble soloist, and composer. Performing Romantic and Classical solo literature alongside jazz-infused modern works and custom piano arrangements.
+          Edmonton-based pianist, ensemble soloist, and composer performing solo and collaborative literature with a focus on tonal nuance, structural clarity, and classical-romantic arranging.
         </p>
         <a href="#work" class="text-link">Explore repertoire &amp; sheet music ↓</a>
       </div>
@@ -43,62 +43,106 @@
     <!-- REPERTOIRE SECTION -->
     <section id="work" class="section">
       <div class="section-header">
-        <h2>Selected Repertoire</h2>
-        <span class="muted">Click any category for full program list</span>
+        <h2>Repertoire</h2>
+        <span class="muted">In Progress &amp; Upcoming</span>
       </div>
 
-      <div class="project-grid">
-        <!-- Card 1: Liszt -->
-        <article class="project-card">
-          <div class="project-thumb open-modal" data-project="0" style="background-color: #161514;">
-            <span>01 / VIRTUOSO ROMANTIC</span>
-          </div>
-          <div class="project-meta">
-            <h3 class="project-title">Franz Liszt</h3>
-            <span class="project-tag">6 Works</span>
-          </div>
-          <p class="project-desc">Spanish Rhapsody (S. 254), Hungarian Rhapsody No. 2, Transcendental Étude No. 8 “Wilde Jagd,” La Campanella, Widmung, and Liebestraum No. 3.</p>
-          <button class="text-link open-modal" data-project="0">View full Liszt list →</button>
-        </article>
+      <!-- TWO-COLUMN ACTIVE & FUTURE LISTS -->
+      <div class="rep-columns">
+        <div class="spec-group">
+          <h3>Currently Working On</h3>
+          <ul class="spec-list">
+            <li>J.S. Bach — Italian Concerto in F Major, BWV 971</li>
+            <li>Frédéric Chopin — Scherzo No. 3 in C-sharp Minor, Op. 39</li>
+            <li>Ludwig van Beethoven — Piano Sonata No. 26 in E-flat Major, Op. 81a “Les Adieux”</li>
+            <li>Nikolai Kapustin — Prelude No. 23 in F Major, Op. 53</li>
+            <li>Sophie-Carmen Eckhardt-Gramatté — Nocturne</li>
+            <li>Pyotr Ilyich Tchaikovsky / Mikhail Pletnev — Pas de Deux (The Nutcracker)</li>
+          </ul>
+        </div>
 
-        <!-- Card 2: Chopin -->
-        <article class="project-card">
-          <div class="project-thumb open-modal" data-project="1" style="background-color: #141518;">
-            <span>02 / BALLADES, SCHERZI &amp; ÉTUDES</span>
-          </div>
-          <div class="project-meta">
-            <h3 class="project-title">Frédéric Chopin</h3>
-            <span class="project-tag">10 Works</span>
-          </div>
-          <p class="project-desc">Ballades Nos. 1–3, Scherzi Nos. 2 &amp; 3, Impromptus Nos. 1 &amp; 4 (Fantaisie-Impromptu), and Études Op. 10 No. 5, Op. 25 Nos. 2 &amp; 11.</p>
-          <button class="text-link open-modal" data-project="1">View full Chopin list →</button>
-        </article>
+        <div class="spec-group">
+          <h3>Future Works to Learn</h3>
+          <ul class="spec-list">
+            <li>Frédéric Chopin — Scherzo No. 4 in E Major, Op. 54</li>
+            <li>Franz Liszt — Mephisto Waltz No. 1, S. 514</li>
+            <li>Franz Liszt — Transcendental Étude No. 11 in D-flat Major, S. 139 “Harmonies du soir”</li>
+            <li>Sergei Rachmaninoff — Moments Musicaux, Op. 16</li>
+            <li>Johann Strauss II / Alfred Grünfeld — Soirée de Vienne, Op. 56</li>
+            <li>Johann Strauss II / Adolf Schulz-Evler — Arabesques on “An der schönen blauen Donau”</li>
+          </ul>
+        </div>
+      </div>
 
-        <!-- Card 3: Beethoven & Schubert -->
-        <article class="project-card">
-          <div class="project-thumb open-modal" data-project="2" style="background-color: #181715;">
-            <span>03 / CLASSICAL &amp; EARLY ROMANTIC</span>
-          </div>
-          <div class="project-meta">
-            <h3 class="project-title">Beethoven &amp; Schubert</h3>
-            <span class="project-tag">6 Works</span>
-          </div>
-          <p class="project-desc">Beethoven’s “Waldstein,” “Appassionata,” and “Les Adieux” Sonatas alongside Schubert’s Sonata in A Major and Impromptus Op. 90 Nos. 2 &amp; 3.</p>
-          <button class="text-link open-modal" data-project="2">View full Classical list →</button>
-        </article>
+      <!-- TOGGLE BUTTON FOR COMPLETE REPERTOIRE -->
+      <div class="rep-toggle-bar">
+        <button id="toggle-full-rep" class="btn-minimal" aria-expanded="false">
+          View Complete Repertoire ↓
+        </button>
+      </div>
 
-        <!-- Card 4: Russian & Modern Jazz-Classical -->
-        <article class="project-card">
-          <div class="project-thumb open-modal" data-project="3" style="background-color: #151717;">
-            <span>04 / RUSSIAN &amp; MODERN</span>
+      <!-- COLLAPSIBLE COMPLETE REPERTOIRE ARCHIVE -->
+      <div id="full-repertoire" class="full-rep-drawer" hidden>
+        <div class="full-rep-grid">
+          <div class="spec-group">
+            <h3>Baroque &amp; Classical</h3>
+            <ul class="spec-list">
+              <li>J.S. Bach — Italian Concerto in F Major, BWV 971</li>
+              <li>Ludwig van Beethoven — Piano Sonata No. 21 in C Major, Op. 53 “Waldstein”</li>
+              <li>Ludwig van Beethoven — Piano Sonata No. 23 in F Minor, Op. 57 “Appassionata”</li>
+              <li>Ludwig van Beethoven — Piano Sonata No. 26 in E-flat Major, Op. 81a “Les Adieux”</li>
+              <li>Franz Schubert — Piano Sonata in A Major (D. 664 / D. 959)</li>
+              <li>Franz Schubert — Impromptu in E-flat Major, Op. 90 No. 2 (D. 899)</li>
+              <li>Franz Schubert — Impromptu in G-flat Major, Op. 90 No. 3 (D. 899)</li>
+            </ul>
           </div>
-          <div class="project-meta">
-            <h3 class="project-title">Rachmaninoff, Bolcom &amp; Kapustin</h3>
-            <span class="project-tag">7 Works</span>
+
+          <div class="spec-group">
+            <h3>Frédéric Chopin</h3>
+            <ul class="spec-list">
+              <li>Ballade No. 1 in G Minor, Op. 23</li>
+              <li>Ballade No. 2 in F Major, Op. 38</li>
+              <li>Ballade No. 3 in A-flat Major, Op. 47</li>
+              <li>Scherzo No. 2 in B-flat Minor, Op. 31</li>
+              <li>Scherzo No. 3 in C-sharp Minor, Op. 39</li>
+              <li>Impromptu No. 1 in A-flat Major, Op. 29</li>
+              <li>Impromptu No. 4 in C-sharp Minor, Op. 66 “Fantaisie-Impromptu”</li>
+              <li>Étude in G-flat Major, Op. 10 No. 5 “Black Keys”</li>
+              <li>Étude in F Minor, Op. 25 No. 2 “The Bees”</li>
+              <li>Étude in A Minor, Op. 25 No. 11 “Winter Wind”</li>
+            </ul>
           </div>
-          <p class="project-desc">Rachmaninoff’s Prelude Op. 23 No. 5 &amp; Liebesleid, Balakirev’s The Lark, Bolcom’s Garden of Eden, Kapustin Op. 53 No. 23, and Hiromi.</p>
-          <button class="text-link open-modal" data-project="3">View full Modern list →</button>
-        </article>
+
+          <div class="spec-group">
+            <h3>Franz Liszt &amp; Romantic</h3>
+            <ul class="spec-list">
+              <li>Franz Liszt — Spanish Rhapsody, S. 254</li>
+              <li>Franz Liszt — Hungarian Rhapsody No. 2 in C-sharp Minor, S. 244/2</li>
+              <li>Franz Liszt — Transcendental Étude No. 8 in C Minor, S. 139 “Wilde Jagd”</li>
+              <li>Franz Liszt — Grandes études de Paganini, S. 141: No. 3 “La Campanella”</li>
+              <li>Robert Schumann / Franz Liszt — Widmung, S. 566</li>
+              <li>Franz Liszt — Liebestraum No. 3 in A-flat Major, S. 541</li>
+              <li>Felix Mendelssohn — Piano Concerto No. 1 in G Minor, Op. 25</li>
+              <li>Mikhail Glinka / Mily Balakirev — The Lark</li>
+            </ul>
+          </div>
+
+          <div class="spec-group">
+            <h3>Russian, Jazz-Classical &amp; Contemporary</h3>
+            <ul class="spec-list">
+              <li>Pyotr Ilyich Tchaikovsky / Mikhail Pletnev — Pas de Deux (The Nutcracker)</li>
+              <li>Sergei Rachmaninoff — Prelude in G Minor, Op. 23 No. 5</li>
+              <li>Fritz Kreisler / Sergei Rachmaninoff — Liebesleid</li>
+              <li>Charles Trenet / Alexis Weissenberg — En avril à Paris</li>
+              <li>Sophie-Carmen Eckhardt-Gramatté — Nocturne</li>
+              <li>Nikolai Kapustin — 24 Preludes in Jazz Style, Op. 53: No. 23 in F Major</li>
+              <li>William Bolcom — The Garden of Eden: I. Old Adam</li>
+              <li>William Bolcom — The Garden of Eden: III. The Serpent’s Kiss</li>
+              <li>Hiromi Uehara — The Tom and Jerry Show</li>
+              <li>Hiromi Uehara — Mr. C.C.</li>
+            </ul>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -106,50 +150,63 @@
     <section id="arrangements" class="section">
       <div class="section-header">
         <h2>Transcriptions &amp; Arrangements</h2>
-        <span class="muted">Free PDF Sheet Music Available</span>
+        <span class="muted">Classical–Romantic Style · Free PDF Scores</span>
       </div>
 
       <div class="arrangements-layout">
         <div class="arrangements-intro">
           <p class="lead-text">
-            Original concert transcriptions and four-hand adaptations arranged for piano.
+            Concert transcriptions and four-hand adaptations written in a Classical–Romantic pianistic idiom.
           </p>
           <p class="body-text">
-            All sheet music for my personal transcriptions is completely free to download and perform. Send an email with the title(s) you would like, and I will gladly send over the PDF scores.
+            Inspired by the golden-age transcription tradition, my arrangements reimagine orchestral, film, and violin works for solo and four-hand piano. All sheet music is completely free—send an email with the title(s) you would like, and I will send over the PDF scores.
           </p>
           <a href="mailto:zchanpiano25@gmail.com?subject=Sheet%20Music%20Request" class="btn-minimal">Request Free Sheet Music ↗</a>
+
+          <div class="spec-group" style="margin-top: 3rem; margin-bottom: 0;">
+            <h3>Currently Transcribing</h3>
+            <ul class="spec-list">
+              <li>Henryk Wieniawski — Scherzo-Tarantelle, Op. 16</li>
+              <li>Alan Menken — I See the Light (Tangled) · <em>Arranged for 4 Hands</em></li>
+            </ul>
+          </div>
         </div>
 
-        <ul class="score-list">
-          <li class="score-item">
-            <div>
-              <span class="score-title">Mendelssohn / Liszt — A Midsummer Night’s Dream (Wedding March)</span>
-              <span class="score-meta">Arranged for Piano Four-Hands (1 Piano, 4 Hands)</span>
-            </div>
-            <a href="mailto:zchanpiano25@gmail.com?subject=Sheet%20Music:%20Wedding%20March%20(4%20Hands)" class="score-link">Request PDF →</a>
-          </li>
-          <li class="score-item">
-            <div>
-              <span class="score-title">Joe Hisaishi — Castle in the Sky (Laputa)</span>
-              <span class="score-meta">Solo Piano Transcription</span>
-            </div>
-            <a href="mailto:zchanpiano25@gmail.com?subject=Sheet%20Music:%20Castle%20in%20the%20Sky" class="score-link">Request PDF →</a>
-          </li>
-          <li class="score-item">
-            <div>
-              <span class="score-title">Joe Hisaishi — One Summer’s Day (Spirited Away)</span>
-              <span class="score-meta">Solo Piano Transcription</span>
-            </div>
-            <a href="mailto:zchanpiano25@gmail.com?subject=Sheet%20Music:%20One%20Summer's%20Day" class="score-link">Request PDF →</a>
-          </li>
-          <li class="score-item">
-            <div>
-              <span class="score-title">Alan Menken — When Will My Life Begin (Tangled)</span>
-              <span class="score-meta">Solo Piano Arrangement</span>
-            </div>
-            <a href="mailto:zchanpiano25@gmail.com?subject=Sheet%20Music:%20When%20Will%20My%20Life%20Begin" class="score-link">Request PDF →</a>
-          </li>
-        </ul>
+        <div>
+          <div class="spec-group" style="margin-bottom: 0.5rem;">
+            <h3>Completed Scores (Available Free)</h3>
+          </div>
+          <ul class="score-list">
+            <li class="score-item">
+              <div>
+                <span class="score-title">Mendelssohn / Liszt — A Midsummer Night’s Dream (Wedding March)</span>
+                <span class="score-meta">Arranged for Piano Four-Hands (1 Piano, 4 Hands)</span>
+              </div>
+              <a href="mailto:zchanpiano25@gmail.com?subject=Sheet%20Music:%20Wedding%20March%20(4%20Hands)" class="score-link">Request PDF →</a>
+            </li>
+            <li class="score-item">
+              <div>
+                <span class="score-title">Joe Hisaishi — Castle in the Sky (Laputa)</span>
+                <span class="score-meta">Solo Piano Transcription</span>
+              </div>
+              <a href="mailto:zchanpiano25@gmail.com?subject=Sheet%20Music:%20Castle%20in%20the%20Sky" class="score-link">Request PDF →</a>
+            </li>
+            <li class="score-item">
+              <div>
+                <span class="score-title">Joe Hisaishi — One Summer’s Day (Spirited Away)</span>
+                <span class="score-meta">Solo Piano Transcription</span>
+              </div>
+              <a href="mailto:zchanpiano25@gmail.com?subject=Sheet%20Music:%20One%20Summer's%20Day" class="score-link">Request PDF →</a>
+            </li>
+            <li class="score-item">
+              <div>
+                <span class="score-title">Alan Menken — When Will My Life Begin (Tangled)</span>
+                <span class="score-meta">Solo Piano Arrangement</span>
+              </div>
+              <a href="mailto:zchanpiano25@gmail.com?subject=Sheet%20Music:%20When%20Will%20My%20Life%20Begin" class="score-link">Request PDF →</a>
+            </li>
+          </ul>
+        </div>
       </div>
     </section>
 
@@ -171,7 +228,7 @@
           <ul class="spec-list">
             <li>Soloist — Wye Strings Ensemble (2026)</li>
             <li>Rose Bowl Award Recipient — Sherwood Park Music Festival (2024)</li>
-            <li>1st Place Music Composition (18 &amp; Under/Over) — AMFA (2024)</li>
+            <li>1st Place, Music Composition (18 &amp; Over) — AMFA (2024)</li>
             <li>Canada West Performing Arts Festival Finalist &amp; Multi-Year Nominee</li>
           </ul>
         </div>
@@ -241,28 +298,6 @@
       </div>
     </footer>
   </main>
-
-  <!-- REPERTOIRE MODAL -->
-  <div id="project-modal" class="modal" aria-hidden="true">
-    <div class="modal-content">
-      <div class="modal-header">
-        <span id="modal-tag" class="muted">Repertoire List</span>
-        <button id="close-modal" class="text-link">Close ✕</button>
-      </div>
-      <h2 id="modal-title">Composer</h2>
-      <div class="modal-details single-col">
-        <div>
-          <h4>Works in Repertoire</h4>
-          <ul id="modal-list" class="modal-repertoire-list"></ul>
-        </div>
-        <div>
-          <h4>Artistic Focus</h4>
-          <p id="modal-execution"></p>
-        </div>
-      </div>
-      <a href="mailto:zchanpiano25@gmail.com?subject=Performance%20or%20Repertoire%20Inquiry" class="btn-minimal">Inquire About Program ↗</a>
-    </div>
-  </div>
 
   <script src="script.js"></script>
 </body>
