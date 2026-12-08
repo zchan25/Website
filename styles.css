@@ -187,6 +187,8 @@ body {
   justify-content: space-between;
   align-items: baseline;
   margin-bottom: 3rem;
+  gap: 1.5rem;
+  flex-wrap: wrap;
 }
 
 .section-header h2 {
@@ -196,9 +198,37 @@ body {
   letter-spacing: -0.015em;
 }
 
+.section-subtitle {
+  font-size: 0.95rem;
+  color: var(--muted);
+  margin-top: 0.4rem;
+}
+
 .muted {
   color: var(--muted);
   font-size: 0.85rem;
+}
+
+/* ABOUT SECTION */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 4.5rem;
+  align-items: start;
+}
+
+.lead-text {
+  font-family: var(--font-serif);
+  font-size: 1.9rem;
+  line-height: 1.32;
+  letter-spacing: -0.01em;
+  margin-bottom: 1.5rem;
+}
+
+.body-text {
+  line-height: 1.8;
+  color: var(--muted);
+  margin-bottom: 2.25rem;
 }
 
 /* REPERTOIRE COLUMNS & COLLAPSIBLE DRAWER */
@@ -287,27 +317,14 @@ body {
   border-bottom-color: var(--accent);
 }
 
-/* ABOUT & AWARDS */
-.about-grid {
+/* HONOURS GRID */
+.honours-grid {
   display: grid;
-  grid-template-columns: 1fr 1.2fr;
-  gap: 4.5rem;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.75rem 4rem;
 }
 
-.lead-text {
-  font-family: var(--font-serif);
-  font-size: 1.9rem;
-  line-height: 1.32;
-  letter-spacing: -0.01em;
-  margin-bottom: 1.5rem;
-}
-
-.body-text {
-  line-height: 1.8;
-  color: var(--muted);
-  margin-bottom: 2.25rem;
-}
-
+/* SHARED SPEC LISTS */
 .spec-group {
   margin-bottom: 2.25rem;
 }
@@ -396,9 +413,9 @@ body {
 @media (max-width: 850px) {
   body { padding: 0 1.25rem; }
   .header-email { display: none; }
-  .nav-links { gap: 1.25rem; font-size: 0.8rem; }
+  .nav-links { gap: 1.1rem; font-size: 0.8rem; }
   .hero { padding: 4.5rem 0; }
-  .rep-columns, .full-rep-grid, .arrangements-layout, .about-grid {
+  .rep-columns, .full-rep-grid, .arrangements-layout, .about-grid, .honours-grid {
     grid-template-columns: 1fr;
     gap: 2.5rem;
   }
